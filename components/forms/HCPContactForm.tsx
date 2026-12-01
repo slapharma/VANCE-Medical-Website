@@ -4,17 +4,9 @@ import { useEffect, useState } from "react";
 import { useFormState, useFormStatus } from "react-dom";
 import { useSearchParams } from "next/navigation";
 import { submitHCPInfo, type HCPSubmitState } from "@/app/healthcare-professionals/action";
+import { ENQUIRY_TOPICS, isEnquiryTopic } from "@/lib/pipeline";
 
 const initialState: HCPSubmitState = { status: "idle" };
-
-const PRODUCT_OPTIONS = [
-  { value: "general", label: "General clinical question" },
-  { value: "epa-ibd", label: "EPA medical food — Inflammatory bowel disease" },
-  { value: "butyrate-ibs", label: "Butyrate capsule — Irritable bowel syndrome" },
-  { value: "pipeline", label: "Pipeline / future products" },
-];
-
-const VALID_PRODUCTS = new Set(PRODUCT_OPTIONS.map((p) => p.value));
 
 export function HCPContactForm() {
   const [state, formAction] = useFormState(submitHCPInfo, initialState);
@@ -25,7 +17,7 @@ export function HCPContactForm() {
   // (set by the "Request product details" button on each pipeline card).
   useEffect(() => {
     const fromUrl = params.get("product");
-    if (fromUrl && VALID_PRODUCTS.has(fromUrl)) {
+    if (fromUrl && isEnquiryTopic(fromUrl)) {
       setProduct(fromUrl);
     }
   }, [params]);
@@ -92,7 +84,7 @@ export function HCPContactForm() {
               "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='%23AEDBDB'><path d='M2 4l4 4 4-4z'/></svg>\")",
           }}
         >
-          {PRODUCT_OPTIONS.map((opt) => (
+          {ENQUIRY_TOPICS.map((opt) => (
             <option key={opt.value} value={opt.value} className="bg-white text-teal-900">
               {opt.label}
             </option>
