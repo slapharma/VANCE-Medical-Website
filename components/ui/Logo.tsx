@@ -7,9 +7,9 @@ export function Logo({ className = "" }: { className?: string }) {
   return (
     <Image
       src="/logo.png"
-      alt="Vance Medical Foods"
-      width={375}
-      height={120}
+      alt="Vance Medical"
+      width={1024}
+      height={346}
       priority
       className={`h-[70px] w-auto md:h-[90px] ${className}`}
     />

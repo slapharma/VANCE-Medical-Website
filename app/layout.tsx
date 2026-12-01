@@ -3,11 +3,11 @@ import "./globals.css";
 import { CookieBanner } from "@/components/ui/CookieBanner";
 
 const SITE_URL = "https://www.vancemedicalfoods.co.uk";
-const SITE_NAME = "Vance Medical Foods";
+const SITE_NAME = "Vance Medical";
 const SITE_TITLE =
-  "Vance Medical Foods | Medical Foods for Gastrointestinal Health";
+  "Vance Medical | Medical Foods for Gastrointestinal Health";
 const SITE_DESC =
-  "Vance Medical Foods Ltd develops medical foods for the dietary management of gastrointestinal conditions, with an indication-led pipeline targeting inflammatory bowel disease (IBD) and irritable bowel syndrome (IBS).";
+  "Vance Medical Ltd develops medical foods for the dietary management of gastrointestinal conditions, with an indication-led pipeline targeting inflammatory bowel disease (IBD) and irritable bowel syndrome (IBS).";
 
 export const metadata: Metadata = {
   title: SITE_TITLE,
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Vance Medical Foods Ltd",
+  name: "Vance Medical Ltd",
   alternateName: "Vance Medical",
   url: SITE_URL,
   logo: `${SITE_URL}/logo.png`,
@@ -78,7 +78,7 @@ const websiteJsonLd = {
   name: SITE_NAME,
   url: SITE_URL,
   description: SITE_DESC,
-  publisher: { "@type": "Organization", name: "Vance Medical Foods Ltd" },
+  publisher: { "@type": "Organization", name: "Vance Medical Ltd" },
   inLanguage: "en-GB",
 };
 

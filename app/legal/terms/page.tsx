@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { LegalShell } from "@/components/legal/LegalShell";
 
 export const metadata: Metadata = {
-  title: "Terms of use | Vance Medical Foods",
+  title: "Terms of use | Vance Medical",
   description:
-    "Terms of use for vancemedicalfoods.co.uk, the website of Vance Medical Foods Ltd.",
+    "Terms of use for vancemedicalfoods.co.uk, the website of Vance Medical Ltd.",
   alternates: { canonical: "/legal/terms" },
 };
 
@@ -17,7 +17,7 @@ export default function TermsPage() {
     >
       <h2>About this site</h2>
       <p>
-        vancemedicalfoods.co.uk is operated by Vance Medical Foods Ltd. The site is
+        vancemedicalfoods.co.uk is operated by Vance Medical Ltd. The site is
         provided for informational purposes about our company and the medical
         foods (Foods for Special Medical Purposes) we develop.
       </p>
@@ -35,7 +35,7 @@ export default function TermsPage() {
       <p>
         All content on the site — including text, brand names (Vance Medical,
         EPAVANCE, BVANCE), logos and images — is the property of Vance Medical
-        Foods Ltd or its licensors and is protected by UK and international
+        Ltd or its licensors and is protected by UK and international
         copyright and trade mark laws. You may view and print pages for
         personal, non-commercial use; any other reuse requires written
         permission.

@@ -7,9 +7,9 @@ import { Reveal } from "@/components/ui/Reveal";
 import { HCPContactForm } from "@/components/forms/HCPContactForm";
 
 export const metadata: Metadata = {
-  title: "For healthcare professionals | Vance Medical Foods",
+  title: "For healthcare professionals | Vance Medical",
   description:
-    "Information for UK healthcare professionals about Vance Medical Foods' pipeline of medical foods (Foods for Special Medical Purposes) for gastrointestinal health.",
+    "Information for UK healthcare professionals about Vance Medical's pipeline of medical foods (Foods for Special Medical Purposes) for gastrointestinal health.",
   alternates: { canonical: "/healthcare-professionals" },
   // No noindex — we want HCP-targeted pages discoverable. The self-declaration
   // is a soft gate (localStorage), not a content restriction.
@@ -69,7 +69,7 @@ export default function HCPPage() {
               Pipeline status
             </h2>
             <p className="mt-4 text-base leading-relaxed text-teal-900/80">
-              Vance Medical Foods develops medical foods (Foods for Special
+              Vance Medical develops medical foods (Foods for Special
               Medical Purposes, FSMP) for the dietary management of specific
               gastrointestinal conditions, used under medical supervision. Our
               two named products are at the following stages:
@@ -312,7 +312,7 @@ export default function HCPPage() {
                 </Row>
                 <Row label="Address">
                   <span className="text-teal-100">
-                    Vance Medical Foods Ltd, United Kingdom
+                    Vance Medical Ltd, United Kingdom
                   </span>
                 </Row>
               </dl>

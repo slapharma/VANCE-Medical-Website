@@ -5,7 +5,7 @@ export function About() {
     <section id="about" className="section-pad bg-white">
       <div className="container-x grid gap-12 md:grid-cols-12">
         <Reveal className="md:col-span-5">
-          <p className="section-pretitle">About Vance Medical Foods</p>
+          <p className="section-pretitle">About Vance Medical</p>
           <h2 className="section-title">
             Three decades of gastroenterology expertise, applied to medical
             foods.
@@ -13,7 +13,7 @@ export function About() {
         </Reveal>
         <Reveal delay={120} className="md:col-span-7">
           <p className="text-lg leading-relaxed text-teal-900/80">
-            Vance Medical Foods Ltd draws on more than 30 years of specialist
+            Vance Medical Ltd draws on more than 30 years of specialist
             gastrointestinal treatment development in partnership with leading
             clinicians and academic centres.
           </p>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { LegalShell } from "@/components/legal/LegalShell";
 
 export const metadata: Metadata = {
-  title: "Privacy notice | Vance Medical Foods",
+  title: "Privacy notice | Vance Medical",
   description:
-    "How Vance Medical Foods Ltd collects, uses and protects personal data submitted via vancemedicalfoods.co.uk.",
+    "How Vance Medical Ltd collects, uses and protects personal data submitted via vancemedicalfoods.co.uk.",
   alternates: { canonical: "/legal/privacy" },
 };
 
@@ -13,11 +13,11 @@ export default function PrivacyPage() {
     <LegalShell
       title="Privacy notice"
       lastUpdated="5 May 2026"
-      intro={`This notice explains how Vance Medical Foods Ltd (“Vance Medical”, “we”, “us”) collects and processes your personal data when you use vancemedicalfoods.co.uk or contact us through the site. We are the data controller for the data described below.`}
+      intro={`This notice explains how Vance Medical Ltd (“Vance Medical”, “we”, “us”) collects and processes your personal data when you use vancemedicalfoods.co.uk or contact us through the site. We are the data controller for the data described below.`}
     >
       <h2>Who we are</h2>
       <p>
-        Vance Medical Foods Ltd is a company registered in England and Wales.
+        Vance Medical Ltd is a company registered in England and Wales.
         You can contact us at{" "}
         <a href="mailto:contact@vancemedicalfoods.co.uk">contact@vancemedicalfoods.co.uk</a> for
         general queries, or{" "}

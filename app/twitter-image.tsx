@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 export const alt =
-  "Vance Medical Foods — Targeted nutrition for gastrointestinal health";
+  "Vance Medical — Targeted nutrition for gastrointestinal health";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -66,7 +66,7 @@ export default function TwitterImage() {
               color: "#AEDBDB",
             }}
           >
-            Vance Medical Foods
+            Vance Medical
           </span>
         </div>
         <div style={{ display: "flex", flexDirection: "column", maxWidth: 940 }}>
@@ -104,7 +104,7 @@ export default function TwitterImage() {
             paddingTop: 28,
           }}
         >
-          <span>Vance Medical Foods Ltd</span>
+          <span>Vance Medical Ltd</span>
           <span style={{ color: "#AEDBDB" }}>vancemedicalfoods.co.uk</span>
         </div>
       </div>
