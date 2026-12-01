@@ -1,7 +1,7 @@
 import Image from "next/image";
 
-// Source: public/logo.png. Heights are 30% below the previous 70px / 90px
-// (now 49px / 63px). Width is sized via Tailwind `w-auto`; intrinsic ratio
+// Source: public/logo.png. Heights are 30% below the original 70px / 90px,
+// then a further 10% (now 44px / 57px). Width is sized via Tailwind `w-auto`; intrinsic ratio
 // preserved. Explicit width/height satisfy next/image and prevent CLS.
 export function Logo({ className = "" }: { className?: string }) {
   return (
@@ -11,7 +11,7 @@ export function Logo({ className = "" }: { className?: string }) {
       width={1024}
       height={346}
       priority
-      className={`h-[49px] w-auto md:h-[63px] ${className}`}
+      className={`h-[44px] w-auto md:h-[57px] ${className}`}
     />
   );
 }

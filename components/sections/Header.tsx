@@ -65,13 +65,13 @@ export function Header() {
   // We render <header> and the mobile drawer as SIBLINGS via a Fragment.
   // The header has `backdrop-blur` which creates a containing block for any
   // descendant `position: fixed` element — if the drawer were nested inside,
-  // its `fixed inset-0` would be clipped to the header's bounding box (~80px
+  // its `fixed inset-0` would be clipped to the header's bounding box (~64px
   // tall on mobile) instead of the viewport. Making the drawer a sibling lets
   // it cover the page properly.
   return (
     <>
       <header className="sticky top-0 z-40 w-full border-b border-teal-100 bg-teal-50/80 backdrop-blur">
-        <div className="container-x flex h-20 items-center justify-between md:h-28">
+        <div className="container-x flex h-16 items-center justify-between md:h-20">
           <Link
             href="/"
             aria-label="Vance Medical — home"
@@ -124,7 +124,7 @@ export function Header() {
             : "invisible pointer-events-none -translate-y-2 opacity-0"
         }`}
       >
-        <div className="container-x flex h-20 items-center justify-between border-b border-teal-100">
+        <div className="container-x flex h-16 items-center justify-between border-b border-teal-100">
           <span className="text-xs font-semibold uppercase tracking-[0.18em] text-teal-700">
             Menu
           </span>
