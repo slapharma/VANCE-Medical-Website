@@ -40,15 +40,18 @@ body {
    Image is 1688x5040 (aspect h/w ≈ 2.99), captured Dec 2026 from the new
    community layout. Frame is aspect-[5/6] (h/w = 1.2), so the image needs to
    scroll (2.99 − 1.2) / 2.99 ≈ 59.8% of its own height to reveal the bottom.
-   We dwell briefly at top and bottom so each state is readable, then ease
-   back. The loop runs 40 s to keep the on-screen pace restful. */
+   We dwell briefly at the bottom, and at the top between loops (92-100%), so
+   each state is readable. There is no dwell at 0%, so the first scroll starts
+   right after the 1 s start delay. The loop runs 40 s to keep the pace restful. */
 @keyframes ghh-scroll {
-  0%, 8% { transform: translateY(0); }
+  0% { transform: translateY(0); }
   46%, 54% { transform: translateY(-59.8%); }
   92%, 100% { transform: translateY(0); }
 }
 .animate-ghh-scroll {
-  animation: ghh-scroll 40s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  /* 1 s delay runs once, before the first loop. The class is only added when
+     the preview is on screen (see ScrollPreview). */
+  animation: ghh-scroll 40s cubic-bezier(0.45, 0, 0.55, 1) 1s infinite;
   will-change: transform;
 }
 @media (prefers-reduced-motion: reduce) {
