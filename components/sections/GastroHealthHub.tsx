@@ -1,12 +1,14 @@
 import Image from "next/image";
 import { Reveal } from "@/components/ui/Reveal";
+import { ScrollPreview } from "@/components/ui/ScrollPreview";
 
-// Source screenshot is 1688 x 7031 (aspect h/w = 4.17). Frame is rendered at
+// Source screenshot is 1688 x 5040 (aspect h/w ≈ 2.99). Frame is rendered at
 // aspect-[5/6] (1.2 tall:wide) so the image needs to scroll
-//   (4.17 - 1.2) / 4.17 ≈ 71.2% of its own height
-// to reveal the rest. The CSS keyframes in globals.css use -71% (rounded down
-// so we don't overscroll past the screenshot's bottom edge) and dwell for 8%
-// on each end so visitors get a moment to register the top and bottom states.
+//   (2.99 - 1.2) / 2.99 ≈ 59.8% of its own height
+// to reveal the rest. The CSS keyframes in globals.css use -59.8% and dwell at
+// the bottom (46-54%) and at the top between loops (92-100%) so visitors get a
+// moment to register each state. ScrollPreview holds the animation back until
+// the frame is on screen, then the CSS adds a 1 s start delay.
 export function GastroHealthHub() {
   return (
     <section
@@ -79,28 +81,18 @@ export function GastroHealthHub() {
                   </span>
                 </div>
                 {/* Scrollable preview window */}
-                <div className="relative w-full overflow-hidden bg-white aspect-[5/6]">
-                  <div className="absolute inset-x-0 top-0 animate-ghh-scroll">
-                    <Image
-                      src="/vancehealthhub-screenshot.png"
-                      alt="Preview of the VanceHealthHub website, scrolling through the community hero, condition guides, recipes and latest articles."
-                      width={1688}
-                      height={5040}
-                      sizes="(min-width: 768px) 50vw, 100vw"
-                      className="block h-auto w-full select-none"
-                      priority={false}
-                    />
-                  </div>
-                  {/* Subtle top + bottom fade so the scroll feels less abrupt */}
-                  <div
-                    aria-hidden
-                    className="pointer-events-none absolute inset-x-0 top-0 h-8 bg-gradient-to-b from-white to-transparent"
+                {/* Starts scrolling 1 s after the window first appears on screen */}
+                <ScrollPreview>
+                  <Image
+                    src="/vancehealthhub-screenshot.png"
+                    alt="Preview of the VanceHealthHub website, scrolling through the community hero, condition guides, recipes and latest articles."
+                    width={1688}
+                    height={5040}
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                    className="block h-auto w-full select-none"
+                    priority={false}
                   />
-                  <div
-                    aria-hidden
-                    className="pointer-events-none absolute inset-x-0 bottom-0 h-8 bg-gradient-to-t from-white to-transparent"
-                  />
-                </div>
+                </ScrollPreview>
               </div>
             </div>
             <div
