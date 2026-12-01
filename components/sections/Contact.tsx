@@ -45,7 +45,7 @@ export function Contact() {
             </Row>
             <Row label="Address">
               <span className="text-teal-100">
-                Vance Medical Foods Ltd, United Kingdom
+                Vance Medical Ltd, United Kingdom
               </span>
             </Row>
           </dl>

@@ -20,7 +20,7 @@ export function GastroHealthHub() {
             VanceHealthHub: knowledge for patients and practitioners.
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-teal-900/80">
-            Vance Medical Foods proudly supports{" "}
+            Vance Medical proudly supports{" "}
             <a
               href="https://www.vancehealthhub.co.uk"
               target="_blank"
@@ -83,9 +83,9 @@ export function GastroHealthHub() {
                   <div className="absolute inset-x-0 top-0 animate-ghh-scroll">
                     <Image
                       src="/vancehealthhub-screenshot.png"
-                      alt="Preview of the VanceHealthHub website, scrolling through hero, latest content, knowledgebase and article sections."
+                      alt="Preview of the VanceHealthHub website, scrolling through the community hero, condition guides, recipes and latest articles."
                       width={1688}
-                      height={7031}
+                      height={5040}
                       sizes="(min-width: 768px) 50vw, 100vw"
                       className="block h-auto w-full select-none"
                       priority={false}

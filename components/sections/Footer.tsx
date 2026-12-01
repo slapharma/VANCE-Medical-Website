@@ -2,11 +2,15 @@ import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
 
-const siteLinks = [
+const siteLinks: { href: string; label: string; external?: boolean }[] = [
   { href: "/#about", label: "About" },
   { href: "/#products", label: "Products" },
   { href: "/#science", label: "Science" },
-  { href: "/#vancehealthhub", label: "VanceHealthHub" },
+  {
+    href: "https://www.vancehealthhub.co.uk",
+    label: "VanceHealthHub",
+    external: true,
+  },
   { href: "/#contact", label: "Contact" },
 ];
 
@@ -25,13 +29,13 @@ export function Footer() {
           <div className="md:col-span-5">
             <Link
               href="/"
-              aria-label="Vance Medical Foods — home"
+              aria-label="Vance Medical — home"
               className="focus-ring -my-1 inline-block"
             >
               <Logo />
             </Link>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-teal-900/75">
-              Vance Medical Foods Ltd develops medical foods (Foods for Special
+              Vance Medical Ltd develops medical foods (Foods for Special
               Medical Purposes) for the dietary management of gastrointestinal
               conditions, used under medical supervision.
             </p>
@@ -46,6 +50,9 @@ export function Footer() {
                 <li key={l.href}>
                   <a
                     href={l.href}
+                    {...(l.external
+                      ? { target: "_blank", rel: "noopener noreferrer" }
+                      : {})}
                     className="focus-ring inline-block py-1.5 transition-colors hover:text-teal-700"
                   >
                     {l.label}
@@ -66,7 +73,7 @@ export function Footer() {
         <div className="mt-12 flex flex-col gap-4 border-t border-teal-100 pt-6 md:flex-row md:items-center md:justify-between">
           <div className="text-xs text-teal-900/80">
             <p>
-              © {new Date().getFullYear()} Vance Medical Foods Ltd. All rights
+              © {new Date().getFullYear()} Vance Medical Ltd. All rights
               reserved.
             </p>
             <p className="mt-1 max-w-2xl">

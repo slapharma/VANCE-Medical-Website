@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { LegalShell } from "@/components/legal/LegalShell";
 
 export const metadata: Metadata = {
-  title: "Accessibility statement | Vance Medical Foods",
+  title: "Accessibility statement | Vance Medical",
   description:
-    "Vance Medical Foods accessibility statement. We aim to meet WCAG 2.1 AA across vancemedicalfoods.co.uk.",
+    "Vance Medical accessibility statement. We aim to meet WCAG 2.1 AA across vancemedicalfoods.co.uk.",
   alternates: { canonical: "/legal/accessibility" },
 };
 
@@ -13,7 +13,7 @@ export default function AccessibilityPage() {
     <LegalShell
       title="Accessibility statement"
       lastUpdated="5 May 2026"
-      intro="Vance Medical Foods is committed to making vancemedicalfoods.co.uk usable for as many people as possible. This statement describes how we approach accessibility, known limitations, and how to report issues."
+      intro="Vance Medical is committed to making vancemedicalfoods.co.uk usable for as many people as possible. This statement describes how we approach accessibility, known limitations, and how to report issues."
     >
       <h2>Standards we aim for</h2>
       <p>
@@ -86,7 +86,7 @@ export default function AccessibilityPage() {
       <p>
         Public bodies are subject to the Public Sector Bodies (Websites and
         Mobile Applications) Accessibility Regulations 2018; Vance Medical
-        Foods is a private organisation and these regulations do not apply
+        is a private organisation and these regulations do not apply
         directly, but we use the same WCAG 2.1 AA target as a guideline.
       </p>
     </LegalShell>
